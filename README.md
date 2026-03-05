@@ -4,7 +4,7 @@
 add-appxpackage -Path ".\filename.bundle-extention"
 ```
 
-https://store.rg-adguard.net/
+https://github.com/mjishnu/alt-app-installer
 
 Store: https://www.microsoft.com/en-us/p/microsoft-store/9wzdncrfjbmp
 
@@ -16,5 +16,5 @@ Sticky Notes: https://apps.microsoft.com/detail/9nblggh4qghw
 
 Notepad: https://apps.microsoft.com/detail/9MSMLRH6LZF3
 
-
+Snipping Tool: https://apps.microsoft.com/detail/9mz95kl8mr0l
 
